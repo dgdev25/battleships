@@ -1,12 +1,9 @@
-.git
-.github
 node_modules
-data
 logs
+data
+.git
+adws
 memory
-assets
-README.md
-start.sh
-repomanifest.md
-.showcase
+docs
+tests
 deploy

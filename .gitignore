@@ -3,3 +3,14 @@ data/
 logs/
 ruvector.db
 .claude-flow/
+
+# sssf runtime
+adws/adw_data/sessions/
+adws/adw_data/sssf.db*
+.env
+__pycache__/
+*.pyc
+
+# arc runtime
+adws/adw_data/arc.db*
+adws/adw_data/last_ui_run.*.log
